@@ -31,8 +31,8 @@ Atuo na criação de aplicações web, APIs REST e soluções práticas voltadas
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :--- |
 | **[StudyBoost](https://github.com/oevemgoncalves/StudyBoost)** *(TCC)* | Plataforma de estudos com IA que processa PDFs e gera automaticamente resumos estruturados, flashcards, quizzes e áudio. | `Python` `FastAPI` `Gemini API` `JavaScript` `Firebase` `Cloudinary` | [Código](https://github.com/oevemgoncalves/StudyBoost) · [Demo](https://study-boost-smoky.vercel.app) |
-| **[SGNA](https://github.com/oevemgoncalves/sgna)** | Sistema web full-stack de gestão administrativa, financeira (mensalidades, caixa, custos), patrimonial e de secretaria com relatórios em PDF/CSV. | `Node.js` `Express` `API REST` `SQLite (SQL)` `React` `Vite` | [Código](https://github.com/oevemgoncalves/sgna) |
-| **Ninho Bank** | Aplicativo web instalável (**PWA**) de gamificação e gestão de pontos com gráficos interativos para acompanhamento individual e de equipes. | `JavaScript` `HTML5` `CSS3` `PWA` `Chart.js` | [Demo](https://ninho-bank.onrender.com) |
+| **SGNA** | Sistema web full-stack de gestão administrativa, financeira (mensalidades, caixa, custos), patrimonial e de secretaria com relatórios em PDF/CSV. | `Node.js` `Express` `API REST` `SQLite (SQL)` `React` `Vite` | *Privado (proteção de dados — demo em entrevista)* |
+| **Ninho Bank** | Aplicativo web instalável (**PWA**) de gamificação e gestão de pontos com gráficos interativos e **Modo Demo** para visitantes. | `JavaScript` `Node.js` `PostgreSQL` `PWA` `Chart.js` | [Demo Online](https://ninho-bank.onrender.com) |
 
 ---
 
